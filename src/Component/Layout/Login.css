@@ -1,0 +1,13 @@
+.privacy-link {
+    color: #0d6efd;
+    text-decoration: underline;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+}
+
+.privacy-link:hover {
+    color: #0a58ca;
+}
